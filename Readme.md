@@ -1,27 +1,27 @@
 <!-- ================= HERO BANNER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:EC4899&height=150&section=header&animation=fadeIn" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=150&section=header&animation=fadeIn" width="100%" alt="banner" />
 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=58&duration=2500&pause=1500&color=A855F7&center=true&vCenter=true&width=800&height=95&lines=Shaikh+Aliya+Firdous&repeat=false" alt="Shaikh Aliya Firdous" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=58&duration=2500&pause=1500&color=58A6FF&center=true&vCenter=true&width=800&height=95&lines=Shaikh+Aliya+Firdous&repeat=false" alt="Shaikh Aliya Firdous" />
 </h1>
 
 <a href="https://github.com/Aliyas-22">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&duration=3000&pause=900&color=EC4899&center=true&vCenter=true&width=700&height=50&lines=Building+reliable+infrastructure+%E2%98%81%EF%B8%8F;CI%2FCD+%7C+AWS+%7C+Docker+%7C+Terraform+%F0%9F%9A%80;Troubleshooting+production+issues+%F0%9F%94%A7;Automating+everything+that+repeats+%E2%9A%99%EF%B8%8F;Learning+by+doing%2C+one+deployment+at+a+time+%F0%9F%93%88" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Building+reliable+infrastructure+%E2%98%81%EF%B8%8F;CI%2FCD+%7C+AWS+%7C+Docker+%7C+Terraform+%F0%9F%9A%80;Troubleshooting+production+issues+%F0%9F%94%A7;Automating+everything+that+repeats+%E2%9A%99%EF%B8%8F;Learning+by+doing%2C+one+deployment+at+a+time+%F0%9F%93%88" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Role-DevOps%20Engineer%20Intern-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Company-Plainsurf%20Solutions-0D1117?style=for-the-badge&logo=buildkite&logoColor=A855F7" />
+<img src="https://img.shields.io/badge/Role-DevOps%20Engineer%20Intern-1F6FEB?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Company-Plainsurf%20Solutions-0D1117?style=for-the-badge&logo=buildkite&logoColor=58A6FF" />
 <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Automation-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/shaikh-aliya-a09234338/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Aliyas-22"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Aliyas-22&label=Profile%20Views&color=7C3AED&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Aliyas-22&label=Profile%20Views&color=1F6FEB&style=flat-square" />
 
 </div>
 
@@ -181,7 +181,7 @@ learn → build → break → fix → automate
 <td>
 <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" />
 <img src="https://img.shields.io/badge/Gitleaks-D32F2F?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Vulnerability%20Scanning-0D1117?style=flat-square&logo=shield&logoColor=A855F7" />
+<img src="https://img.shields.io/badge/Vulnerability%20Scanning-0D1117?style=flat-square&logo=shield&logoColor=58A6FF" />
 </td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@ learn → build → break → fix → automate
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/1%20Git%20Push-7C3AED?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/1%20Git%20Push-1F6FEB?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/%E2%86%92-30363D?style=for-the-badge" />
 <img src="https://img.shields.io/badge/2%20Gitleaks-D32F2F?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/%E2%86%92-30363D?style=for-the-badge" />
@@ -251,12 +251,12 @@ learn → build → break → fix → automate
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aliyas-22&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=EC4899&icon_color=A855F7&text_color=C9D1D9&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aliyas-22&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=EC4899&text_color=C9D1D9&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aliyas-22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aliyas-22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Aliyas-22&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=FF9900&currStreakLabel=EC4899" />
+<img src="https://streak-stats.demolab.com?user=Aliyas-22&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF9900&currStreakLabel=58A6FF" />
 
 </div>
 
@@ -265,7 +265,7 @@ learn → build → break → fix → automate
 ### 📈 Contribution Activity
 
 <div align="center">
-<img src="https://ghchart.rshah.org/A855F7/Aliyas-22" alt="Aliyas-22 contribution chart" width="95%" />
+<img src="https://ghchart.rshah.org/58A6FF/Aliyas-22" alt="Aliyas-22 contribution chart" width="95%" />
 </div>
 
 <br/>
@@ -307,4 +307,4 @@ I'm always happy to talk DevOps, cloud, and automation, or to learn from people 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:0D1117&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="footer" />
